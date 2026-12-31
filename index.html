@@ -1,1 +1,55 @@
-Hamarosan...
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magyarországi Kadét Versenyek – Versenynaptár</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="container">
+            <span class="badge">HONVÉD KADÉT PROGRAM</span>
+            <h1>Magyarországi Kadét Versenyek</h1>
+            <p>Országos katonai, honvédelmi és sportversenyek időrendben – részletes leírásokkal és tudnivalókkal.</p>
+            
+            <div class="filter-bar">
+                <button class="filter-btn active" onclick="filterEvents('all', this)">Összes verseny</button>
+                <button class="filter-btn" onclick="filterEvents('hs', this)">Honvédelmi Sportszövetség (HS)</button>
+                <button class="filter-btn" onclick="filterEvents('hm', this)">HM / Magyar Honvédség / Közös</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="timeline-grid" id="eventsContainer"></div>
+    </main>
+
+    <div id="eventModal" class="modal" onclick="closeModalOutside(event)">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <div id="modalTag" class="card-tag"></div>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDate" class="modal-meta"></p>
+            
+            <div class="modal-body">
+                <h3>Részletes tudnivalók és versenyszámok</h3>
+                <p id="modalDesc"></p>
+                <ul id="modalDetails"></ul>
+            </div>
+
+            <div class="modal-gallery">
+                <img id="modalImg1" src="" alt="Verseny fotó 1">
+                <img id="modalImg2" src="" alt="Verseny fotó 2">
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Kadét Versenyek Portál &copy; 2026 | Készült a Honvéd Kadét Program iránt érdeklődőknek.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
