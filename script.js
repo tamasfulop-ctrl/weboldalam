@@ -79,7 +79,7 @@ const eventsData = [
         img1: "sakk.jpg.jpg",
         img2: "sakk2.jpg.jpg"
     },
-     {
+    {
         id: 6,
         order: "6. állomás • Tavasz (Március–Április)",
         title: "Honvédelmi Airsoft Szituációs Lövészverseny",
@@ -126,6 +126,7 @@ const eventsData = [
         ],
         img1: "járőr.jpg.jpg",
         img2: "járőr2.jpg.jpg"
+    },
     {
         id: 9,
         order: "9. állomás • Tavasz vége (Május vége)",
@@ -155,8 +156,8 @@ const eventsData = [
             "Lebonyolítás: egyenes kieséses párbajrendszer, nagy koncentrációt igénylő döntő.",
             "Esemény: itt adják át az egész tanéves Honvéd Kadét Kupa vándorserlegeit is."
         ],
-        img1: "tüz.jpg.jpg",
-        img2: "tüz2.jpg.jpg"
+        img1: "tűz.jpg.jpg",
+        img2: "tűz2.jpg.jpg"
     }
 ];
 
