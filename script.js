@@ -12,8 +12,8 @@ const eventsData = [
             "Elmélet és ügyesség: távbecslés, Honvédelmi Totó, elsősegélynyújtás, kézigránát-hajítás.",
             "Résztvevők: Honvéd Kadét Programban résztvevő és nyílt középiskolai csapatok."
         ],
-        img1: "képek/hadi.jpg.jpg",
-        img2: "képek/hadi2.jpg.jpg"
+        img1: "hadi.jpg.jpg",
+        img2: "hadi2.jpg.jpg"
     },
     {
         id: 2,
@@ -28,8 +28,8 @@ const eventsData = [
             "Célja: a katonai közelharc alapjainak és a sportszerű küzdelemnek a népszerűsítése.",
             "Pontszerzés: az elért helyezések beleszámítanak az éves Honvéd Kadét Kupa intézményi pontversenybe."
         ],
-        img1: "képek/kinizsi.jpg.jpg",
-        img2: "képek/kinizsi2.jpg.jpg"
+        img1: "kinizsi.jpg.jpg",
+        img2: "kinizsi2.jpg.jpg"
     },
     {
         id: 3,
@@ -44,8 +44,8 @@ const eventsData = [
             "Résztvevők: Honvéd Kadét Programos iskolák csapatai.",
             "Díjazás: értékes tárgynyeremények és Honvéd Kadét Kupa pontok."
         ],
-        img1: "képek/game.jpg.jpg",
-        img2: "képek/game2.jpg.jpg"
+        img1: "game.jpg.jpg",
+        img2: "game2.jpg.jpg"
     },
     {
         id: 4,
@@ -60,8 +60,8 @@ const eventsData = [
             "Biztonság: szigorú lőtéri rendszabályok és szakképzett lövészetvezetők felügyelete mellett.",
             "Felkészülés: a Honvédelmi Sportközpontok ingyenes gyakorlási lehetőséget biztosítanak."
         ],
-        img1: "képek/lövész.jpg.jpg",
-        img2: "képek/lövész2.jpg.jpg"
+        img1: "lövész.jpg.jpg",
+        img2: "lövész2.jpg.jpg"
     },
     {
         id: 5,
@@ -76,8 +76,8 @@ const eventsData = [
             "Lebonyolítás: 2 versenynap, 4 különböző korosztályban, rapid játékidővel.",
             "Célja: a logikai és taktikai készségek fejlesztése, a kadét közösség építése."
         ],
-        img1: "képek/sakk.jpg.jpg",
-        img2: "képek/sakk2.jpg.jpg"
+        img1: "sakk.jpg.jpg",
+        img2: "sakk2.jpg.jpg"
     },
      {
         id: 6,
@@ -92,8 +92,8 @@ const eventsData = [
             "Célcsoport: elsősorban a Honvéd Kadét Program kiemelt (HKP I.) intézményei.",
             "Felszerelés: a szervezők biztosítják a szabványos airsoft eszközöket és védőfelszerelést."
         ],
-        img1: "képek/airsoft.jpg.jpg",
-        img2: "képek/airsoft2.jpg.jpg"
+        img1: "airsoft.jpg.jpg",
+        img2: "airsoft2.jpg.jpg"
     },
     {
         id: 7,
@@ -108,8 +108,8 @@ const eventsData = [
             "Kiemelt feladatok: mátrix futás, kombinált lövészet, elsősegélynyújtás, lézer váltófutás.",
             "Díjazás: a döntős helyezések kiemelt szorzóval számítanak a Honvéd Kadét Kupába."
         ],
-        img1: "képek/v.jpg.jpg",
-        img2: "képek/v2.jpg.jpg"
+        img1: "v.jpg.jpg",
+        img2: "v2.jpg.jpg"
     },
     {
         id: 8,
@@ -124,8 +124,8 @@ const eventsData = [
             "Kihívás: több kilométeres menetgyaloglás/futás ellenőrzőpontokkal.",
             "Résztvevők: Honvéd Kadét Programos középiskolai járőrcsapatok."
         ],
-        img1: "képek/járőr.jpg.jpg",
-        img2: "képek/járőr2.jpg.jpg"
+        img1: "járőr.jpg.jpg",
+        img2: "járőr2.jpg.jpg"
     {
         id: 9,
         order: "9. állomás • Tavasz vége (Május vége)",
@@ -139,8 +139,8 @@ const eventsData = [
             "Kategóriák: egyéni kadét, instruktori futam, valamint intézményi és vegyes csapatverseny.",
             "Tét: itt dől el gyakran a Honvéd Kadét Kupa éves összesített győztesének kiléte."
         ],
-        img1: "képek/bánk.jpg.jpg",
-        img2: "képek/bánk2.jpg.jpg"
+        img1: "bánk.jpg.jpg",
+        img2: "bánk2.jpg.jpg"
     },
     {
         id: 10,
@@ -155,8 +155,8 @@ const eventsData = [
             "Lebonyolítás: egyenes kieséses párbajrendszer, nagy koncentrációt igénylő döntő.",
             "Esemény: itt adják át az egész tanéves Honvéd Kadét Kupa vándorserlegeit is."
         ],
-        img1: "képek/tüz.jpg.jpg",
-        img2: "képek/tüz2.jpg.jpg"
+        img1: "tüz.jpg.jpg",
+        img2: "tüz2.jpg.jpg"
     }
 ];
 
