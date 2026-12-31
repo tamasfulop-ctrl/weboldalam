@@ -126,7 +126,6 @@ const eventsData = [
         ],
         img1: "képek/járőr.jpg.jpg",
         img2: "képek/járőr2.jpg.jpg"
-    },
     {
         id: 9,
         order: "9. állomás • Tavasz vége (Május vége)",
