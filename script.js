@@ -171,15 +171,7 @@ function renderEvents(filter) {
         const card = document.createElement('div');
         card.className = 'event-card';
         card.onclick = () => openModal(ev.id);
-        card.innerHTML = `
-            <div class="card-header">
-                <span class="order-badge">${ev.order}</span>
-                <span class="card-tag ${tagClass}">${ev.organizerName}</span>
-            </div>
-            <h2>${ev.title}</h2>
-            <p>${ev.shortDesc}</p>
-            <div class="card-footer"><span>Részletek és fotók megtekintése &rarr;</span></div>
-        `;
+        card.innerHTML = '<div><div class="card-header"><span class="order-badge">' + ev.order + '</span><span class="card-tag ' + tagClass + '">' + ev.organizerName + '</span></div><h2>' + ev.title + '</h2><p>' + ev.shortDesc + '</p></div><div class="card-footer">Részletek és fotók megtekintése &rarr;</div>';
         container.appendChild(card);
     });
 }
@@ -194,31 +186,3 @@ function openModal(id) {
     const ev = eventsData.find(item => item.id === id);
     if (!ev) return;
     const tagEl = document.getElementById('modalTag');
-    tagEl.textContent = ev.organizerName;
-    tagEl.className = 'card-tag ' + (ev.organizerType === 'hs' ? 'tag-hs' : 'tag-hm');
-    document.getElementById('modalTitle').textContent = ev.title;
-    document.getElementById('modalDate').textContent = "Időrendi besorolás: " + ev.order;
-    document.getElementById('modalDesc').textContent = ev.fullDesc;
-    const ul = document.getElementById('modalDetails');
-    ul.innerHTML = '';
-    ev.details.forEach(detail => {
-        const li = document.createElement('li');
-        li.textContent = detail;
-        ul.appendChild(li);
-    });
-    document.getElementById('modalImg1').src = ev.img1;
-    document.getElementById('modalImg2').src = ev.img2;
-    document.getElementById('eventModal').style.display = 'flex';
-    document.body.style.overflow = 'hidden';
-}
-
-function closeModal() {
-    document.getElementById('eventModal').style.display = 'none';
-    document.body.style.overflow = 'auto';
-}
-
-function closeModalOutside(e) {
-    if (e.target.id === 'eventModal') closeModal();
-}
-
-renderEvents('all');
